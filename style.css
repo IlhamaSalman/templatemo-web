@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 100;
+    color: #1286a6;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.logo:hover {
+    color: #1ca3a3;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #5b5858;
+    position: relative;
+}
+
+nav a:hover,
+nav a.active {
+    color: #1ca3a3;
+    border-bottom: 2px solid #1ca3a3;
+}
+
+.hero {
+    position: relative;
+    text-align: center;
+}
+
+.hero img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.search-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.search-box input {
+    padding: 10px;
+    width: 300px;
+    color: #1ca3a3;
+}
+
+.search-box button {
+    padding: 10px;
+    background-color: #1ca3a3;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+main {
+    padding: 40px 20px;
+}
+
+main h2 {
+    color: #1ca3a3;
+    margin-bottom: 20px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+
+.photo-card {
+  width: 345px;
+  background-color: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.photo-card:hover {
+  transform: scale(1.03);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #666;
+}
+
+.pagination {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.pagination button {
+    margin: 0 5px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #eee;
+    cursor: pointer;
+    border-radius: 10px;
+    width: 60px;
+    height: 60px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.pagination button:hover {
+    background-color: #1ca3a3;
+  color: white;
+}
+
+.pagination button.active {
+    background-color: #1ca3a3;
+    color: white;
+}
+
+.pagination button.previous {
+    background-color: #1ca3a3;
+    color: white;
+    float: left;
+    cursor: not-allowed;
+    width: 160px;
+    height: 60px;
+
+}
+
+.pagination button.next_page {
+    background-color: #1ca3a3;
+    color: white;
+    float: right;
+    cursor: pointer;
+    width: 160px;
+    height: 60px;
+}
+
+.footer {
+  background-color: #eee;
+  padding: 40px 0;
+  font-family: Arial, sans-serif;
+  color: #777;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.footer-column.about h3,
+.footer-column.links h3 {
+  color: #009999;
+  margin-bottom: 15px;
+  text-align: right;
+}
+
+.footer-column.about p {
+  line-height: 1.6;
+}
+
+.footer-column.about a,
+.footer-column.links a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.footer-column.links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+  text-align: right;
+}
+
+.footer-column.links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column.links ul li a {
+  color: #777;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column.links ul li a:hover {
+  color: #009999;
+}
+
+.social-icons a {
+  display: inline-block;
+  background: white;
+  border-radius: 4px;
+  padding: 8px;
+  margin-right: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #009999;
+}
+
+.social-icons img {
+  width: 16px;
+  height: 16px;
+}
+
+.footer-column.policies {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  min-width: 150px;
+}
+
+.footer-column.policies a {
+  color: #777;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.footer-column.policies a:hover {
+  color: #009999;
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  color: #aaa;
+  font-size: 14px;
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
